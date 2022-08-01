@@ -7,7 +7,7 @@ The behaviors currently available in the Human plugin:
 * 	**Download files** – randomly download either a Wikipedia page, XKCD comic, or NIST publication to the `~/Downloads` directory
 * 	**List files in the current directory** – perform a basic `ls` command on Mac/Linux or `dir` command on Windows 
 * 	**Create a blank Microsoft Paint file** – open Microsoft Paint and save the blank file (This behavior is only available for Windows) 
-* 	**Select a random website and browse** – navigate to a random website from a given list on Google Chrome 
+* 	**Select a random website and browse** – navigate to a random website from a given list on Google Chrome and browse on the site
 * 	**Search for something on Google** – using Google Chrome, google a random search term from a given list, hover and click the "I'm Feeling Lucky" button, browse the search results, click on a result, and navigate on the website
 *	**Execute custom commands** – execute any shell command that the user specifies
 
