@@ -10,7 +10,7 @@ The behaviors currently available in the Human plugin:
 * 	**Select a random website and browse** – navigate to a random website from a given list on Google Chrome and browse on the site
 * 	**Search for something on Google** – using Google Chrome, google a random search term from a given list, hover and click the "I'm Feeling Lucky" button, browse the search results, click on a result, and navigate on the website
 *	**Execute custom commands** – execute any shell command that the user specifies
-
+*	**Execute custom commands** – execute any shell command that the user specifies
 ## Installation & Setup 
 1.	Ensure that the [human plugin](https://github.com/mitre/human) is downloaded to the `caldera/plugins/human` directory.
 2.	Add "- human" to the list of plugins in the `caldera/conf/default.yml` and/or `caldera/conf/local.yml` files.
