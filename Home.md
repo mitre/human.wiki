@@ -6,13 +6,13 @@ The human plugin will allow you to build a “human” which will run continuous
 The behaviors currently available in the Human plugin:
 * 	**Download files** – randomly download either a Wikipedia page, XKCD comic, or NIST publication to the `~/Downloads` directory
 * 	**List files in the current directory** – perform a basic `ls` command on Mac/Linux or `dir` command on Windows 
-* 	**Create a blank Microsoft Paint file** – open Microsoft Paint and save the blank file (This behavior is only available for Windows) 
+* 	**Create a blank Microsoft Paint file** – open Microsoft Paint and save the blank file (Only available for Windows) 
 * 	**Select a random website and browse** – navigate to a random website from a given list on Google Chrome and browse on the site
 * 	**Search for something on Google** – using Google Chrome, google a random search term from a given list, hover and click the "I'm Feeling Lucky" button, browse the search results, click on a result, and navigate on the website
 *	**Execute custom commands** – execute any shell command that the user specifies
 *	**Browse YouTube** –  using Google Chrome, search for videos on YouTube, select a random result, watch the video, and click on suggested videos
-*	**Create documents using Apache OpenOffice Calc** – create and interact with spreadsheets 
-*	**Create spreadsheets using Apache OpenOffice Writer** – create and interact with documents and export PDFs
+*	**Create documents using Apache OpenOffice Calc** – create and interact with spreadsheets (Only available for Windows. Tested with Apache OpenOffice 4.1.13) 
+*	**Create spreadsheets using Apache OpenOffice Writer** – create and interact with documents and export PDFs (Only available for Windows. Tested with Apache OpenOffice 4.1.13) 
 
 ## Installation & Setup 
 1.	Ensure that the [human plugin](https://github.com/mitre/human) is downloaded to the `caldera/plugins/human` directory.
